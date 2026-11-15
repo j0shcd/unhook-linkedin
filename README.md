@@ -34,7 +34,7 @@ without reloading the page.
 
 ## Development
 
-Requires patched Node 24.22.1+ in the 24.x line and pnpm 11.28.8.
+Requires patched Node 24.22.3+ in the 24.x line and pnpm 11.28.12.
 Firefox builds target Firefox 121+.
 
 ```bash
@@ -136,8 +136,22 @@ candidate and actual checkout. Reappeared iCloud dependency conflicts were
 removed by a guarded fresh-tree swap; the complete prior tree is retained for
 rollback.
 [Installer advisory](https://github.com/pnpm/pnpm/security/advisories/GHSA-vq4v-j7r6-jq4m).
-The Volta global pnpm default is separate and remains unchanged pending owner
-approval; do not assume this repository pin updated other installations.
+On 15 November, the pin and minimum advance to pnpm 11.28.12, and the
+external Node floor advances to the supported 24.22.3 security patch. The installed
+mise 11.28.8 standalone binary embeds Node 26.12.1, below the
+[26.13.1 security release](https://nodejs.org/en/blog/release/v26.13.1);
+external Node updates do not patch that embedded runtime. The official
+[11.28.12 archive](https://github.com/pnpm/pnpm/releases/tag/v11.28.12)
+digest and binary were verified; an isolated metadata probe confirms Node
+26.13.1. No application lock entries or explicit-install policy change. The
+Rust workspace inventory still needs production-feature/call-path review,
+so this is a bounded runtime repair rather than a complete bundle attestation.
+Installed mise tools and the global default remain separate and unchanged. A
+frozen isolated install, regression suite, types and both production builds pass
+with external Node 24.22.3; the audit retains the known moderate phin finding.
+The runtime-floor probe fails the old embedded Node and passes the candidate.
+Publication remains pending owner confirmation; the unrelated version bump
+remains unstaged in the working checkout.
 
 
 The 29 October 2026 cleanup updates WXT 0.19 to 0.21.5 and its React module to
