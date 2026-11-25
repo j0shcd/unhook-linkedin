@@ -6,6 +6,7 @@ settings:
 
 overrides:
   '@vitejs/plugin-react': ^4.3.4
+  vite: ~6.4.6
 
 importers:
 
@@ -23,7 +24,7 @@ importers:
         version: 2.6.2
       '@tailwindcss/vite':
         specifier: ^4.3.3
-        version: 4.3.3(vite@6.4.5(@types/node@26.6.5)(jiti@2.7.0)(lightningcss@1.32.0))
+        version: 4.3.3(vite@6.4.6(@types/node@26.6.5)(jiti@2.7.0)(lightningcss@1.32.0))
       '@types/react':
         specifier: ^18.3.31
         version: 18.3.31
@@ -32,10 +33,10 @@ importers:
         version: 18.3.7(@types/react@18.3.31)
       '@wxt-dev/module-react':
         specifier: ^1.2.2
-        version: 1.2.2(vite@6.4.5(@types/node@26.6.5)(jiti@2.7.0)(lightningcss@1.32.0))(wxt@0.21.5(rollup@4.65.1)(typescript@5.9.3)(vite@6.4.5(@types/node@26.6.5)(jiti@2.7.0)(lightningcss@1.32.0)))
+        version: 1.2.2(vite@6.4.6(@types/node@26.6.5)(jiti@2.7.0)(lightningcss@1.32.0))(wxt@0.21.5(rollup@4.65.1)(typescript@5.9.3)(vite@6.4.6(@types/node@26.6.5)(jiti@2.7.0)(lightningcss@1.32.0)))
       potrace:
         specifier: ^2.1.8
-        version: 2.1.8
+        version: 2.1.8(debug@4.4.3)
       tailwindcss:
         specifier: ^4.3.3
         version: 4.3.3
@@ -44,7 +45,7 @@ importers:
         version: 5.9.3
       wxt:
         specifier: ^0.21.5
-        version: 0.21.5(rollup@4.65.1)(typescript@5.9.3)(vite@6.4.5(@types/node@26.6.5)(jiti@2.7.0)(lightningcss@1.32.0))
+        version: 0.21.5(rollup@4.65.1)(typescript@5.9.3)(vite@6.4.6(@types/node@26.6.5)(jiti@2.7.0)(lightningcss@1.32.0))
 
 packages:
 
@@ -832,7 +833,7 @@ packages:
   '@tailwindcss/vite@4.3.3':
     resolution: {integrity: sha512-yYU8cogLeSh/ms2jh8Fj7jaba/EWa7Ja6GoUqYZaraEuCI5YS6ms6ObZgjjedm+jm6XZjdNRWBpPP6Z86oOxcw==}
     peerDependencies:
-      vite: ^5.2.0 || ^6 || ^7 || ^8
+      vite: ~6.4.6
 
   '@topcli/prompts@4.0.0':
     resolution: {integrity: sha512-kkKYPb4k/6kRdnESt77B5vJrrYnYHIYczwv0P1c+tfN/IWEx3KZeKEHoUq7sImIyBEXWdA2uakIroD9pmRJziQ==}
@@ -877,7 +878,7 @@ packages:
     resolution: {integrity: sha512-gUu9hwfWvvEDBBmgtAowQCojwZmJ5mcLn3aufeCsitijs3+f2NsrPtlAWIR6OPiqljl96GVCUbLe0HyqIpVaoA==}
     engines: {node: ^14.18.0 || >=16.0.0}
     peerDependencies:
-      vite: ^4.2.0 || ^5.0.0 || ^6.0.0 || ^7.0.0
+      vite: ~6.4.6
 
   '@webext-core/fake-browser@2.0.1':
     resolution: {integrity: sha512-4x5z1z8F0KU8ShF4ForXJ8qnA8oZTy7HYjI91Mbpdzp3H3hU9HR6TNPUxfWtSpFz2FwgEircuJKQg0qFIn6RLg==}
@@ -894,7 +895,7 @@ packages:
   '@wxt-dev/module-react@1.2.2':
     resolution: {integrity: sha512-+lRLi1r9dAXpLySWSIWHLJ1h/nFzR20iQnx3RNrKyA6oJg4+ClOluVXozHjfPg9Okfy/umtffiOopGayASrg6w==}
     peerDependencies:
-      vite: ^5.4.19 || ^6.3.4 || ^7.0.0 || ^8.0.0-0
+      vite: ~6.4.6
       wxt: '>=0.19.16'
 
   '@wxt-dev/storage@1.3.0':
@@ -1640,8 +1641,8 @@ packages:
   utif@2.0.1:
     resolution: {integrity: sha512-Z/S1fNKCicQTf375lIP9G8Sa1H/phcysstNrrSdZKj1f9g58J4NMgb5IgiEZN9/nLMPDwF0W7hdOe9Qq2IYoLg==}
 
-  vite@6.4.5:
-    resolution: {integrity: sha512-4enwjFfi4IwtEh0w+jPzpLVOFQiPHmmzPxcHXQOyEur47o6u0jE573DmGpjA+7irXoMLYRZD5ZaFUEneS3abPg==}
+  vite@6.4.6:
+    resolution: {integrity: sha512-RtsraAwEG68idOA6iUOoIpOlcSKROnf815aIq9qHTSrDNpLoBrBa12suyfcEd8qn0xwOVQI1Yhm1GbmTjF600A==}
     engines: {node: ^18.0.0 || ^20.0.0 || >=22.0.0}
     hasBin: true
     peerDependencies:
@@ -1694,7 +1695,7 @@ packages:
     peerDependencies:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
       typescript: '>=5.4'
-      vite: ^6.3.4 || ^7.0.0 || ^8.0.0-0
+      vite: ~6.4.6
       web-ext: '>=9.2.0'
     peerDependenciesMeta:
       eslint:
@@ -1949,14 +1950,14 @@ snapshots:
   '@esbuild/win32-x64@0.25.12':
     optional: true
 
-  '@jimp/bmp@0.14.0(@jimp/custom@0.14.0)':
+  '@jimp/bmp@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))':
     dependencies:
       '@babel/runtime': 7.29.10
-      '@jimp/custom': 0.14.0
+      '@jimp/custom': 0.14.0(debug@4.4.3)
       '@jimp/utils': 0.14.0
       bmp-js: 0.1.0
 
-  '@jimp/core@0.14.0':
+  '@jimp/core@0.14.0(debug@4.4.3)':
     dependencies:
       '@babel/runtime': 7.29.10
       '@jimp/utils': 0.14.0
@@ -1964,7 +1965,7 @@ snapshots:
       buffer: 5.7.1
       exif-parser: 0.1.12
       file-type: 9.0.0
-      load-bmfont: 1.4.2
+      load-bmfont: 1.4.2(debug@4.4.3)
       mkdirp: 0.5.6
       phin: 2.9.3
       pixelmatch: 4.0.2
@@ -1972,225 +1973,225 @@ snapshots:
     transitivePeerDependencies:
       - debug
 
-  '@jimp/custom@0.14.0':
+  '@jimp/custom@0.14.0(debug@4.4.3)':
     dependencies:
       '@babel/runtime': 7.29.10
-      '@jimp/core': 0.14.0
+      '@jimp/core': 0.14.0(debug@4.4.3)
     transitivePeerDependencies:
       - debug
 
-  '@jimp/gif@0.14.0(@jimp/custom@0.14.0)':
+  '@jimp/gif@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))':
     dependencies:
       '@babel/runtime': 7.29.10
-      '@jimp/custom': 0.14.0
+      '@jimp/custom': 0.14.0(debug@4.4.3)
       '@jimp/utils': 0.14.0
       gifwrap: 0.9.4
       omggif: 1.0.10
 
-  '@jimp/jpeg@0.14.0(@jimp/custom@0.14.0)':
+  '@jimp/jpeg@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))':
     dependencies:
       '@babel/runtime': 7.29.10
-      '@jimp/custom': 0.14.0
+      '@jimp/custom': 0.14.0(debug@4.4.3)
       '@jimp/utils': 0.14.0
       jpeg-js: 0.4.4
 
-  '@jimp/plugin-blit@0.14.0(@jimp/custom@0.14.0)':
+  '@jimp/plugin-blit@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))':
     dependencies:
       '@babel/runtime': 7.29.10
-      '@jimp/custom': 0.14.0
+      '@jimp/custom': 0.14.0(debug@4.4.3)
       '@jimp/utils': 0.14.0
 
-  '@jimp/plugin-blur@0.14.0(@jimp/custom@0.14.0)':
+  '@jimp/plugin-blur@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))':
     dependencies:
       '@babel/runtime': 7.29.10
-      '@jimp/custom': 0.14.0
+      '@jimp/custom': 0.14.0(debug@4.4.3)
       '@jimp/utils': 0.14.0
 
-  '@jimp/plugin-circle@0.14.0(@jimp/custom@0.14.0)':
+  '@jimp/plugin-circle@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))':
     dependencies:
       '@babel/runtime': 7.29.10
-      '@jimp/custom': 0.14.0
+      '@jimp/custom': 0.14.0(debug@4.4.3)
       '@jimp/utils': 0.14.0
 
-  '@jimp/plugin-color@0.14.0(@jimp/custom@0.14.0)':
+  '@jimp/plugin-color@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))':
     dependencies:
       '@babel/runtime': 7.29.10
-      '@jimp/custom': 0.14.0
+      '@jimp/custom': 0.14.0(debug@4.4.3)
       '@jimp/utils': 0.14.0
       tinycolor2: 1.6.0
 
-  '@jimp/plugin-contain@0.14.0(@jimp/custom@0.14.0)(@jimp/plugin-blit@0.14.0(@jimp/custom@0.14.0))(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0))(@jimp/plugin-scale@0.14.0(@jimp/custom@0.14.0)(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0)))':
+  '@jimp/plugin-contain@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))(@jimp/plugin-blit@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))(@jimp/plugin-scale@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))))':
     dependencies:
       '@babel/runtime': 7.29.10
-      '@jimp/custom': 0.14.0
-      '@jimp/plugin-blit': 0.14.0(@jimp/custom@0.14.0)
-      '@jimp/plugin-resize': 0.14.0(@jimp/custom@0.14.0)
-      '@jimp/plugin-scale': 0.14.0(@jimp/custom@0.14.0)(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0))
+      '@jimp/custom': 0.14.0(debug@4.4.3)
+      '@jimp/plugin-blit': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))
+      '@jimp/plugin-resize': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))
+      '@jimp/plugin-scale': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))
       '@jimp/utils': 0.14.0
 
-  '@jimp/plugin-cover@0.14.0(@jimp/custom@0.14.0)(@jimp/plugin-crop@0.14.0(@jimp/custom@0.14.0))(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0))(@jimp/plugin-scale@0.14.0(@jimp/custom@0.14.0)(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0)))':
+  '@jimp/plugin-cover@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))(@jimp/plugin-crop@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))(@jimp/plugin-scale@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))))':
     dependencies:
       '@babel/runtime': 7.29.10
-      '@jimp/custom': 0.14.0
-      '@jimp/plugin-crop': 0.14.0(@jimp/custom@0.14.0)
-      '@jimp/plugin-resize': 0.14.0(@jimp/custom@0.14.0)
-      '@jimp/plugin-scale': 0.14.0(@jimp/custom@0.14.0)(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0))
+      '@jimp/custom': 0.14.0(debug@4.4.3)
+      '@jimp/plugin-crop': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))
+      '@jimp/plugin-resize': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))
+      '@jimp/plugin-scale': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))
       '@jimp/utils': 0.14.0
 
-  '@jimp/plugin-crop@0.14.0(@jimp/custom@0.14.0)':
+  '@jimp/plugin-crop@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))':
     dependencies:
       '@babel/runtime': 7.29.10
-      '@jimp/custom': 0.14.0
+      '@jimp/custom': 0.14.0(debug@4.4.3)
       '@jimp/utils': 0.14.0
 
-  '@jimp/plugin-displace@0.14.0(@jimp/custom@0.14.0)':
+  '@jimp/plugin-displace@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))':
     dependencies:
       '@babel/runtime': 7.29.10
-      '@jimp/custom': 0.14.0
+      '@jimp/custom': 0.14.0(debug@4.4.3)
       '@jimp/utils': 0.14.0
 
-  '@jimp/plugin-dither@0.14.0(@jimp/custom@0.14.0)':
+  '@jimp/plugin-dither@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))':
     dependencies:
       '@babel/runtime': 7.29.10
-      '@jimp/custom': 0.14.0
+      '@jimp/custom': 0.14.0(debug@4.4.3)
       '@jimp/utils': 0.14.0
 
-  '@jimp/plugin-fisheye@0.14.0(@jimp/custom@0.14.0)':
+  '@jimp/plugin-fisheye@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))':
     dependencies:
       '@babel/runtime': 7.29.10
-      '@jimp/custom': 0.14.0
+      '@jimp/custom': 0.14.0(debug@4.4.3)
       '@jimp/utils': 0.14.0
 
-  '@jimp/plugin-flip@0.14.0(@jimp/custom@0.14.0)(@jimp/plugin-rotate@0.14.0(@jimp/custom@0.14.0)(@jimp/plugin-blit@0.14.0(@jimp/custom@0.14.0))(@jimp/plugin-crop@0.14.0(@jimp/custom@0.14.0))(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0)))':
+  '@jimp/plugin-flip@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))(@jimp/plugin-rotate@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))(@jimp/plugin-blit@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))(@jimp/plugin-crop@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))))':
     dependencies:
       '@babel/runtime': 7.29.10
-      '@jimp/custom': 0.14.0
-      '@jimp/plugin-rotate': 0.14.0(@jimp/custom@0.14.0)(@jimp/plugin-blit@0.14.0(@jimp/custom@0.14.0))(@jimp/plugin-crop@0.14.0(@jimp/custom@0.14.0))(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0))
+      '@jimp/custom': 0.14.0(debug@4.4.3)
+      '@jimp/plugin-rotate': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))(@jimp/plugin-blit@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))(@jimp/plugin-crop@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))
       '@jimp/utils': 0.14.0
 
-  '@jimp/plugin-gaussian@0.14.0(@jimp/custom@0.14.0)':
+  '@jimp/plugin-gaussian@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))':
     dependencies:
       '@babel/runtime': 7.29.10
-      '@jimp/custom': 0.14.0
+      '@jimp/custom': 0.14.0(debug@4.4.3)
       '@jimp/utils': 0.14.0
 
-  '@jimp/plugin-invert@0.14.0(@jimp/custom@0.14.0)':
+  '@jimp/plugin-invert@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))':
     dependencies:
       '@babel/runtime': 7.29.10
-      '@jimp/custom': 0.14.0
+      '@jimp/custom': 0.14.0(debug@4.4.3)
       '@jimp/utils': 0.14.0
 
-  '@jimp/plugin-mask@0.14.0(@jimp/custom@0.14.0)':
+  '@jimp/plugin-mask@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))':
     dependencies:
       '@babel/runtime': 7.29.10
-      '@jimp/custom': 0.14.0
+      '@jimp/custom': 0.14.0(debug@4.4.3)
       '@jimp/utils': 0.14.0
 
-  '@jimp/plugin-normalize@0.14.0(@jimp/custom@0.14.0)':
+  '@jimp/plugin-normalize@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))':
     dependencies:
       '@babel/runtime': 7.29.10
-      '@jimp/custom': 0.14.0
+      '@jimp/custom': 0.14.0(debug@4.4.3)
       '@jimp/utils': 0.14.0
 
-  '@jimp/plugin-print@0.14.0(@jimp/custom@0.14.0)(@jimp/plugin-blit@0.14.0(@jimp/custom@0.14.0))':
+  '@jimp/plugin-print@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))(@jimp/plugin-blit@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))(debug@4.4.3)':
     dependencies:
       '@babel/runtime': 7.29.10
-      '@jimp/custom': 0.14.0
-      '@jimp/plugin-blit': 0.14.0(@jimp/custom@0.14.0)
+      '@jimp/custom': 0.14.0(debug@4.4.3)
+      '@jimp/plugin-blit': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))
       '@jimp/utils': 0.14.0
-      load-bmfont: 1.4.2
+      load-bmfont: 1.4.2(debug@4.4.3)
     transitivePeerDependencies:
       - debug
 
-  '@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0)':
+  '@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))':
     dependencies:
       '@babel/runtime': 7.29.10
-      '@jimp/custom': 0.14.0
+      '@jimp/custom': 0.14.0(debug@4.4.3)
       '@jimp/utils': 0.14.0
 
-  '@jimp/plugin-rotate@0.14.0(@jimp/custom@0.14.0)(@jimp/plugin-blit@0.14.0(@jimp/custom@0.14.0))(@jimp/plugin-crop@0.14.0(@jimp/custom@0.14.0))(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0))':
+  '@jimp/plugin-rotate@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))(@jimp/plugin-blit@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))(@jimp/plugin-crop@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))':
     dependencies:
       '@babel/runtime': 7.29.10
-      '@jimp/custom': 0.14.0
-      '@jimp/plugin-blit': 0.14.0(@jimp/custom@0.14.0)
-      '@jimp/plugin-crop': 0.14.0(@jimp/custom@0.14.0)
-      '@jimp/plugin-resize': 0.14.0(@jimp/custom@0.14.0)
+      '@jimp/custom': 0.14.0(debug@4.4.3)
+      '@jimp/plugin-blit': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))
+      '@jimp/plugin-crop': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))
+      '@jimp/plugin-resize': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))
       '@jimp/utils': 0.14.0
 
-  '@jimp/plugin-scale@0.14.0(@jimp/custom@0.14.0)(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0))':
+  '@jimp/plugin-scale@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))':
     dependencies:
       '@babel/runtime': 7.29.10
-      '@jimp/custom': 0.14.0
-      '@jimp/plugin-resize': 0.14.0(@jimp/custom@0.14.0)
+      '@jimp/custom': 0.14.0(debug@4.4.3)
+      '@jimp/plugin-resize': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))
       '@jimp/utils': 0.14.0
 
-  '@jimp/plugin-shadow@0.14.0(@jimp/custom@0.14.0)(@jimp/plugin-blur@0.14.0(@jimp/custom@0.14.0))(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0))':
+  '@jimp/plugin-shadow@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))(@jimp/plugin-blur@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))':
     dependencies:
       '@babel/runtime': 7.29.10
-      '@jimp/custom': 0.14.0
-      '@jimp/plugin-blur': 0.14.0(@jimp/custom@0.14.0)
-      '@jimp/plugin-resize': 0.14.0(@jimp/custom@0.14.0)
+      '@jimp/custom': 0.14.0(debug@4.4.3)
+      '@jimp/plugin-blur': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))
+      '@jimp/plugin-resize': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))
       '@jimp/utils': 0.14.0
 
-  '@jimp/plugin-threshold@0.14.0(@jimp/custom@0.14.0)(@jimp/plugin-color@0.14.0(@jimp/custom@0.14.0))(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0))':
+  '@jimp/plugin-threshold@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))(@jimp/plugin-color@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))':
     dependencies:
       '@babel/runtime': 7.29.10
-      '@jimp/custom': 0.14.0
-      '@jimp/plugin-color': 0.14.0(@jimp/custom@0.14.0)
-      '@jimp/plugin-resize': 0.14.0(@jimp/custom@0.14.0)
+      '@jimp/custom': 0.14.0(debug@4.4.3)
+      '@jimp/plugin-color': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))
+      '@jimp/plugin-resize': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))
       '@jimp/utils': 0.14.0
 
-  '@jimp/plugins@0.14.0(@jimp/custom@0.14.0)':
+  '@jimp/plugins@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))(debug@4.4.3)':
     dependencies:
       '@babel/runtime': 7.29.10
-      '@jimp/custom': 0.14.0
-      '@jimp/plugin-blit': 0.14.0(@jimp/custom@0.14.0)
-      '@jimp/plugin-blur': 0.14.0(@jimp/custom@0.14.0)
-      '@jimp/plugin-circle': 0.14.0(@jimp/custom@0.14.0)
-      '@jimp/plugin-color': 0.14.0(@jimp/custom@0.14.0)
-      '@jimp/plugin-contain': 0.14.0(@jimp/custom@0.14.0)(@jimp/plugin-blit@0.14.0(@jimp/custom@0.14.0))(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0))(@jimp/plugin-scale@0.14.0(@jimp/custom@0.14.0)(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0)))
-      '@jimp/plugin-cover': 0.14.0(@jimp/custom@0.14.0)(@jimp/plugin-crop@0.14.0(@jimp/custom@0.14.0))(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0))(@jimp/plugin-scale@0.14.0(@jimp/custom@0.14.0)(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0)))
-      '@jimp/plugin-crop': 0.14.0(@jimp/custom@0.14.0)
-      '@jimp/plugin-displace': 0.14.0(@jimp/custom@0.14.0)
-      '@jimp/plugin-dither': 0.14.0(@jimp/custom@0.14.0)
-      '@jimp/plugin-fisheye': 0.14.0(@jimp/custom@0.14.0)
-      '@jimp/plugin-flip': 0.14.0(@jimp/custom@0.14.0)(@jimp/plugin-rotate@0.14.0(@jimp/custom@0.14.0)(@jimp/plugin-blit@0.14.0(@jimp/custom@0.14.0))(@jimp/plugin-crop@0.14.0(@jimp/custom@0.14.0))(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0)))
-      '@jimp/plugin-gaussian': 0.14.0(@jimp/custom@0.14.0)
-      '@jimp/plugin-invert': 0.14.0(@jimp/custom@0.14.0)
-      '@jimp/plugin-mask': 0.14.0(@jimp/custom@0.14.0)
-      '@jimp/plugin-normalize': 0.14.0(@jimp/custom@0.14.0)
-      '@jimp/plugin-print': 0.14.0(@jimp/custom@0.14.0)(@jimp/plugin-blit@0.14.0(@jimp/custom@0.14.0))
-      '@jimp/plugin-resize': 0.14.0(@jimp/custom@0.14.0)
-      '@jimp/plugin-rotate': 0.14.0(@jimp/custom@0.14.0)(@jimp/plugin-blit@0.14.0(@jimp/custom@0.14.0))(@jimp/plugin-crop@0.14.0(@jimp/custom@0.14.0))(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0))
-      '@jimp/plugin-scale': 0.14.0(@jimp/custom@0.14.0)(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0))
-      '@jimp/plugin-shadow': 0.14.0(@jimp/custom@0.14.0)(@jimp/plugin-blur@0.14.0(@jimp/custom@0.14.0))(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0))
-      '@jimp/plugin-threshold': 0.14.0(@jimp/custom@0.14.0)(@jimp/plugin-color@0.14.0(@jimp/custom@0.14.0))(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0))
+      '@jimp/custom': 0.14.0(debug@4.4.3)
+      '@jimp/plugin-blit': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))
+      '@jimp/plugin-blur': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))
+      '@jimp/plugin-circle': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))
+      '@jimp/plugin-color': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))
+      '@jimp/plugin-contain': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))(@jimp/plugin-blit@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))(@jimp/plugin-scale@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))))
+      '@jimp/plugin-cover': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))(@jimp/plugin-crop@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))(@jimp/plugin-scale@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))))
+      '@jimp/plugin-crop': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))
+      '@jimp/plugin-displace': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))
+      '@jimp/plugin-dither': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))
+      '@jimp/plugin-fisheye': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))
+      '@jimp/plugin-flip': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))(@jimp/plugin-rotate@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))(@jimp/plugin-blit@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))(@jimp/plugin-crop@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))))
+      '@jimp/plugin-gaussian': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))
+      '@jimp/plugin-invert': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))
+      '@jimp/plugin-mask': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))
+      '@jimp/plugin-normalize': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))
+      '@jimp/plugin-print': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))(@jimp/plugin-blit@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))(debug@4.4.3)
+      '@jimp/plugin-resize': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))
+      '@jimp/plugin-rotate': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))(@jimp/plugin-blit@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))(@jimp/plugin-crop@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))
+      '@jimp/plugin-scale': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))
+      '@jimp/plugin-shadow': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))(@jimp/plugin-blur@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))
+      '@jimp/plugin-threshold': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))(@jimp/plugin-color@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))(@jimp/plugin-resize@0.14.0(@jimp/custom@0.14.0(debug@4.4.3)))
       timm: 1.7.1
     transitivePeerDependencies:
       - debug
 
-  '@jimp/png@0.14.0(@jimp/custom@0.14.0)':
+  '@jimp/png@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))':
     dependencies:
       '@babel/runtime': 7.29.10
-      '@jimp/custom': 0.14.0
+      '@jimp/custom': 0.14.0(debug@4.4.3)
       '@jimp/utils': 0.14.0
       pngjs: 3.4.0
 
-  '@jimp/tiff@0.14.0(@jimp/custom@0.14.0)':
+  '@jimp/tiff@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))':
     dependencies:
       '@babel/runtime': 7.29.10
-      '@jimp/custom': 0.14.0
+      '@jimp/custom': 0.14.0(debug@4.4.3)
       utif: 2.0.1
 
-  '@jimp/types@0.14.0(@jimp/custom@0.14.0)':
+  '@jimp/types@0.14.0(@jimp/custom@0.14.0(debug@4.4.3))':
     dependencies:
       '@babel/runtime': 7.29.10
-      '@jimp/bmp': 0.14.0(@jimp/custom@0.14.0)
-      '@jimp/custom': 0.14.0
-      '@jimp/gif': 0.14.0(@jimp/custom@0.14.0)
-      '@jimp/jpeg': 0.14.0(@jimp/custom@0.14.0)
-      '@jimp/png': 0.14.0(@jimp/custom@0.14.0)
-      '@jimp/tiff': 0.14.0(@jimp/custom@0.14.0)
+      '@jimp/bmp': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))
+      '@jimp/custom': 0.14.0(debug@4.4.3)
+      '@jimp/gif': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))
+      '@jimp/jpeg': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))
+      '@jimp/png': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))
+      '@jimp/tiff': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))
       timm: 1.7.1
 
   '@jimp/utils@0.14.0':
@@ -2429,12 +2430,12 @@ snapshots:
       '@tailwindcss/oxide-win32-arm64-msvc': 4.3.3
       '@tailwindcss/oxide-win32-x64-msvc': 4.3.3
 
-  '@tailwindcss/vite@4.3.3(vite@6.4.5(@types/node@26.6.5)(jiti@2.7.0)(lightningcss@1.32.0))':
+  '@tailwindcss/vite@4.3.3(vite@6.4.6(@types/node@26.6.5)(jiti@2.7.0)(lightningcss@1.32.0))':
     dependencies:
       '@tailwindcss/node': 4.3.3
       '@tailwindcss/oxide': 4.3.3
       tailwindcss: 4.3.3
-      vite: 6.4.5(@types/node@26.6.5)(jiti@2.7.0)(lightningcss@1.32.0)
+      vite: 6.4.6(@types/node@26.6.5)(jiti@2.7.0)(lightningcss@1.32.0)
 
   '@topcli/prompts@4.0.0': {}
 
@@ -2481,7 +2482,7 @@ snapshots:
       '@types/prop-types': 15.7.15
       csstype: 3.2.3
 
-  '@vitejs/plugin-react@4.7.0(vite@6.4.5(@types/node@26.6.5)(jiti@2.7.0)(lightningcss@1.32.0))':
+  '@vitejs/plugin-react@4.7.0(vite@6.4.6(@types/node@26.6.5)(jiti@2.7.0)(lightningcss@1.32.0))':
     dependencies:
       '@babel/core': 7.29.7
       '@babel/plugin-transform-react-jsx-self': 7.29.7(@babel/core@7.29.7)
@@ -2489,7 +2490,7 @@ snapshots:
       '@rolldown/pluginutils': 1.0.0-beta.27
       '@types/babel__core': 7.20.5
       react-refresh: 0.17.0
-      vite: 6.4.5(@types/node@26.6.5)(jiti@2.7.0)(lightningcss@1.32.0)
+      vite: 6.4.6(@types/node@26.6.5)(jiti@2.7.0)(lightningcss@1.32.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -2508,11 +2509,11 @@ snapshots:
     dependencies:
       '@types/har-format': 1.2.16
 
-  '@wxt-dev/module-react@1.2.2(vite@6.4.5(@types/node@26.6.5)(jiti@2.7.0)(lightningcss@1.32.0))(wxt@0.21.5(rollup@4.65.1)(typescript@5.9.3)(vite@6.4.5(@types/node@26.6.5)(jiti@2.7.0)(lightningcss@1.32.0)))':
+  '@wxt-dev/module-react@1.2.2(vite@6.4.6(@types/node@26.6.5)(jiti@2.7.0)(lightningcss@1.32.0))(wxt@0.21.5(rollup@4.65.1)(typescript@5.9.3)(vite@6.4.6(@types/node@26.6.5)(jiti@2.7.0)(lightningcss@1.32.0)))':
     dependencies:
-      '@vitejs/plugin-react': 4.7.0(vite@6.4.5(@types/node@26.6.5)(jiti@2.7.0)(lightningcss@1.32.0))
-      vite: 6.4.5(@types/node@26.6.5)(jiti@2.7.0)(lightningcss@1.32.0)
-      wxt: 0.21.5(rollup@4.65.1)(typescript@5.9.3)(vite@6.4.5(@types/node@26.6.5)(jiti@2.7.0)(lightningcss@1.32.0))
+      '@vitejs/plugin-react': 4.7.0(vite@6.4.6(@types/node@26.6.5)(jiti@2.7.0)(lightningcss@1.32.0))
+      vite: 6.4.6(@types/node@26.6.5)(jiti@2.7.0)(lightningcss@1.32.0)
+      wxt: 0.21.5(rollup@4.65.1)(typescript@5.9.3)(vite@6.4.6(@types/node@26.6.5)(jiti@2.7.0)(lightningcss@1.32.0))
     transitivePeerDependencies:
       - supports-color
 
@@ -2581,9 +2582,9 @@ snapshots:
 
   caniuse-lite@1.0.30001819: {}
 
-  centra@2.7.0:
+  centra@2.7.0(debug@4.4.3):
     dependencies:
-      follow-redirects: 1.16.2
+      follow-redirects: 1.16.2(debug@4.4.3)
     transitivePeerDependencies:
       - debug
 
@@ -2761,7 +2762,9 @@ snapshots:
     dependencies:
       to-regex-range: 5.0.1
 
-  follow-redirects@1.16.2: {}
+  follow-redirects@1.16.2(debug@4.4.3):
+    optionalDependencies:
+      debug: 4.4.3
 
   fsevents@2.3.3:
     optional: true
@@ -2825,12 +2828,12 @@ snapshots:
     dependencies:
       is-docker: 2.2.1
 
-  jimp@0.14.0:
+  jimp@0.14.0(debug@4.4.3):
     dependencies:
       '@babel/runtime': 7.29.10
-      '@jimp/custom': 0.14.0
-      '@jimp/plugins': 0.14.0(@jimp/custom@0.14.0)
-      '@jimp/types': 0.14.0(@jimp/custom@0.14.0)
+      '@jimp/custom': 0.14.0(debug@4.4.3)
+      '@jimp/plugins': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))(debug@4.4.3)
+      '@jimp/types': 0.14.0(@jimp/custom@0.14.0(debug@4.4.3))
       regenerator-runtime: 0.13.11
     transitivePeerDependencies:
       - debug
@@ -2904,14 +2907,14 @@ snapshots:
       htmlparser2: 10.1.0
       uhyphen: 0.2.0
 
-  load-bmfont@1.4.2:
+  load-bmfont@1.4.2(debug@4.4.3):
     dependencies:
       buffer-equal: 0.0.1
       mime: 1.6.0
       parse-bmfont-ascii: 1.0.6
       parse-bmfont-binary: 1.0.6
       parse-bmfont-xml: 1.1.6
-      phin: 3.7.1
+      phin: 3.7.1(debug@4.4.3)
       xhr: 2.6.0
       xtend: 4.0.2
     transitivePeerDependencies:
@@ -3016,9 +3019,9 @@ snapshots:
 
   phin@2.9.3: {}
 
-  phin@3.7.1:
+  phin@3.7.1(debug@4.4.3):
     dependencies:
-      centra: 2.7.0
+      centra: 2.7.0(debug@4.4.3)
     transitivePeerDependencies:
       - debug
 
@@ -3052,9 +3055,9 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.2.2
 
-  potrace@2.1.8:
+  potrace@2.1.8(debug@4.4.3):
     dependencies:
-      jimp: 0.14.0
+      jimp: 0.14.0(debug@4.4.3)
     transitivePeerDependencies:
       - debug
 
@@ -3227,7 +3230,7 @@ snapshots:
     dependencies:
       pako: 1.0.11
 
-  vite@6.4.5(@types/node@26.6.5)(jiti@2.7.0)(lightningcss@1.32.0):
+  vite@6.4.6(@types/node@26.6.5)(jiti@2.7.0)(lightningcss@1.32.0):
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.7)
@@ -3249,7 +3252,7 @@ snapshots:
       string-width: 4.2.3
       strip-ansi: 6.0.1
 
-  wxt@0.21.5(rollup@4.65.1)(typescript@5.9.3)(vite@6.4.5(@types/node@26.6.5)(jiti@2.7.0)(lightningcss@1.32.0)):
+  wxt@0.21.5(rollup@4.65.1)(typescript@5.9.3)(vite@6.4.6(@types/node@26.6.5)(jiti@2.7.0)(lightningcss@1.32.0)):
     dependencies:
       '@1natsu/wait-element': 5.0.0
       '@aklinker1/rollup-plugin-visualizer': 5.12.0(rollup@4.65.1)
@@ -3279,7 +3282,7 @@ snapshots:
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
       unimport: 3.14.6(rollup@4.65.1)
-      vite: 6.4.5(@types/node@26.6.5)(jiti@2.7.0)(lightningcss@1.32.0)
+      vite: 6.4.6(@types/node@26.6.5)(jiti@2.7.0)(lightningcss@1.32.0)
     optionalDependencies:
       typescript: 5.9.3
     transitivePeerDependencies:
