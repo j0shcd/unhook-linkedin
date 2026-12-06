@@ -20,13 +20,13 @@
     "security:audit": "pnpm --ignore-pnpmfile audit --audit-level low"
   },
   "dependencies": {
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@resvg/resvg-js": "^2.6.2",
     "@tailwindcss/vite": "^4.3.3",
-    "@types/react": "^18.3.31",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^18.3.7",
     "@wxt-dev/module-react": "^1.2.2",
     "potrace": "^2.1.8",
