@@ -21,6 +21,10 @@ export function App() {
   }
 
   const off = !settings.enabled;
+  const status = error === 'save' ? 'Unsaved changes'
+    : error === 'load' ? 'Settings unavailable'
+    : off ? 'Paused'
+    : settings.blockFeed ? 'On' : 'Feed visible';
 
   return (
     <div className="flex flex-col">
@@ -30,8 +34,8 @@ export function App() {
           <Logo className="h-7 w-7 text-ink dark:text-paper" />
           <div>
             <div className="text-sm font-semibold leading-tight">Unhook for LinkedIn</div>
-            <div className="text-[11px] text-muted dark:text-paper/60">
-              {settings.enabled ? 'On' : 'Paused'}
+            <div role="status" className="text-[11px] text-muted dark:text-paper/60">
+              {status}
             </div>
           </div>
         </div>
@@ -78,7 +82,7 @@ export function App() {
 function SettingsError({ error, retry }: { error: 'load' | 'save'; retry: () => void }) {
   return (
     <div role="alert" className="text-sm">
-      <p>{error === 'load' ? 'Couldn’t load your settings.' : 'Your last change wasn’t saved.'}</p>
+      <p>{error === 'load' ? 'Couldn’t load your settings.' : 'Couldn’t save your settings. Try again before closing.'}</p>
       <button type="button" onClick={retry} className="mt-2 rounded bg-ink px-3 py-2 text-paper hover:bg-ink/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 dark:bg-paper dark:text-ink dark:hover:bg-paper/90">
         Try again
       </button>
@@ -93,7 +97,7 @@ function PowerButton({ enabled, onToggle }: { enabled: boolean; onToggle: () => 
       onClick={onToggle}
       aria-label={enabled ? 'Pause Unhook' : 'Resume Unhook'}
       title={enabled ? 'Pause Unhook' : 'Resume Unhook'}
-      className={`grid h-9 w-9 place-items-center rounded-full transition-colors ${
+      className={`grid h-9 w-9 shrink-0 place-items-center rounded-full transition-colors ${
         enabled
           ? 'bg-ink text-paper hover:bg-ink/90 dark:bg-paper dark:text-ink dark:hover:bg-paper/90'
           : 'bg-ink/10 text-muted hover:bg-ink/20 dark:bg-paper/15 dark:text-paper/60 dark:hover:bg-paper/25'
@@ -114,15 +118,16 @@ function ThemePicker({ value, onChange }: { value: Theme; onChange: (t: Theme) =
     { v: 'dark', label: 'Dark' },
   ];
   return (
-    <div className="grid grid-cols-3 gap-1 rounded-md bg-ink/5 p-1 dark:bg-paper/10">
+    <div role="group" aria-label="Theme" className="flex flex-wrap gap-1 rounded-md bg-ink/5 p-1 dark:bg-paper/10">
       {opts.map((o) => (
         <button
           key={o.v}
           type="button"
+          aria-pressed={value === o.v}
           onClick={() => onChange(o.v)}
-          className={`rounded px-2 py-1 text-xs font-medium transition ${
+          className={`min-w-max flex-1 rounded px-2 py-1 text-xs font-medium transition ${
             value === o.v
-              ? 'bg-paper text-ink shadow-sm dark:bg-paper/20 dark:text-paper'
+              ? 'bg-paper text-ink shadow-sm inset-ring inset-ring-ink/50 dark:bg-paper/20 dark:text-paper dark:inset-ring-paper/60'
               : 'text-muted hover:text-ink dark:text-paper/60 dark:hover:text-paper'
           }`}
         >

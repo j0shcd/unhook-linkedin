@@ -19,6 +19,8 @@ It works entirely on-device: no accounts, no analytics, no automatic network req
 If settings cannot be loaded, the popup shows **Try again** and the LinkedIn
 page stays usable without blocking. A later settings change restores normal
 operation. Failed saves keep your selection visible with a retry button.
+The popup shows **Unsaved changes** after a failed save, **Paused** when
+Unhook is paused, and **Feed visible** when home feed blocking is off.
 
 ## Privacy
 

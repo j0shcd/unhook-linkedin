@@ -22,7 +22,7 @@ export function Toggle({ checked, onChange, label, description, disabled }: Togg
         className={`relative mt-0.5 inline-flex h-5 w-9 shrink-0 items-center rounded-full transition-colors ${
           checked
             ? 'bg-ink dark:bg-paper'
-            : 'bg-ink/20 dark:bg-paper/25'
+            : 'bg-ink/50 dark:bg-paper/50'
         }`}
       >
         <span
